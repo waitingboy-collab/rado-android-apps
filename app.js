@@ -103,6 +103,41 @@ const apps = [
       en: "Unofficial app, not affiliated with TikTok. Use responsibly.",
     },
   },
+  {
+    id: "podredi",
+    icon: "icons/podredi.svg",
+    repo: "https://github.com/waitingboy-collab/podredi-android",
+    apk: "https://github.com/waitingboy-collab/podredi-android/releases/latest",
+    name: { bg: "Подреди — приложения в папки", en: "Podredi — Apps in Folders" },
+    description: {
+      bg: "Подрежда разпилените приложения на телефона в папки по категории — автоматично, още при първото отваряне.",
+      en: "Sorts the scattered apps on your phone into folders by category — automatically, the first time you open it.",
+    },
+    features: {
+      bg: [
+        "Автоматични папки: Комуникация, Социални, Снимки и видео, Финанси, Пазаруване, Храна, Инструменти и още",
+        "Познава българските приложения — банки, eMAG, OLX, Glovo, БДЖ",
+        "Задръж пръст върху приложение, за да го преместиш или да направиш своя папка",
+        "Добавяш папка на началния екран като пряк път",
+        "Без интернет, без реклами и без специални разрешения",
+      ],
+      en: [
+        "Automatic folders: Communication, Social, Photo & Video, Finance, Shopping, Food, Tools and more",
+        "Knows Bulgarian apps — banks, eMAG, OLX, Glovo, BDZ",
+        "Long-press an app to move it or to create your own folder",
+        "Add any folder to your home screen as a shortcut",
+        "No internet, no ads and no special permissions",
+      ],
+    },
+    requirements: {
+      bg: ["Android 8.0+"],
+      en: ["Android 8.0+"],
+    },
+    note: {
+      bg: "На Xiaomi разреши „Преки пътища на началния екран“ в настройките на приложението, за да добавяш папки там.",
+      en: "On Xiaomi, allow “Home screen shortcuts” in the app's settings to add folders there.",
+    },
+  },
 ];
 
 /* --------------------------------------------------------------------------
@@ -112,7 +147,7 @@ const i18n = {
   bg: {
     "meta.title": "Android приложения — Радослав Чакъров",
     "meta.description":
-      "Безплатни Android приложения от Радослав Чакъров: акомпанимент и помощник за каба гайда, приветствия за TikTok LIVE. Свали APK директно от GitHub.",
+      "Безплатни Android приложения от Радослав Чакъров: акомпанимент и помощник за каба гайда, приветствия за TikTok LIVE и подреждане на приложенията в папки. Свали APK директно от GitHub.",
     "header.name": "Радослав Чакъров",
     "lang.label": "Език",
     "hero.eyebrow": "Kotlin + Jetpack Compose",
@@ -144,7 +179,7 @@ const i18n = {
   en: {
     "meta.title": "Android Apps — Radoslav Chakarov",
     "meta.description":
-      "Free Android apps by Radoslav Chakarov: accompaniment and a beginner's helper for the kaba gaida, welcomes for TikTok LIVE. Download the APK straight from GitHub.",
+      "Free Android apps by Radoslav Chakarov: accompaniment and a beginner's helper for the kaba gaida, welcomes for TikTok LIVE and sorting your apps into folders. Download the APK straight from GitHub.",
     "header.name": "Radoslav Chakarov",
     "lang.label": "Language",
     "hero.eyebrow": "Kotlin + Jetpack Compose",
