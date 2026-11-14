@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <!-- скала на тунера -->
+  <path d="M12 42a20 20 0 0 1 40 0" fill="none" stroke="#f0fdfa" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 18v5M18 26l3 3M46 26l-3 3M12.5 36h4.5M47 36h4.5" stroke="#f0fdfa" stroke-width="3" stroke-linecap="round"/>
+  <!-- стрелка -->
+  <path d="M32 42 39 27" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="42" r="4.5" fill="#fde68a"/>
+  <!-- графика на тона -->
+  <path d="M12 52c4-3 6 3 10 0s6-3 10 0 6 3 10 0 6-2 10 0" fill="none" stroke="#99f6e4" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

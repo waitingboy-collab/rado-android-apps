@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Android приложения — Радослав Чакъров</title>
+    <meta
+      name="description"
+      content="Безплатни Android приложения от Радослав Чакъров: акомпанимент и помощник за каба гайда, приветствия за TikTok LIVE. Свали APK директно от GitHub."
+    />
+    <meta name="author" content="Радослав Чакъров" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#fffaf3" />
+    <link rel="canonical" href="https://rado-android-apps.vercel.app/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Android приложения — Радослав Чакъров" />
+    <meta property="og:title" content="Android приложения — Радослав Чакъров" />
+    <meta
+      property="og:description"
+      content="Безплатни Android приложения: акомпанимент и помощник за каба гайда, приветствия за TikTok LIVE. Свали APK директно от GitHub."
+    />
+    <meta property="og:url" content="https://rado-android-apps.vercel.app/" />
+    <meta property="og:image" content="https://rado-android-apps.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Android приложения — Радослав Чакъров" />
+    <meta property="og:locale" content="bg_BG" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Tailwind (Play CDN, без build стъпка) -->
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: "#fffaf3",
+              brand: {
+                50: "#fff4ed",
+                100: "#ffe6d4",
+                200: "#ffc9a8",
+                300: "#fea371",
+                400: "#fb7338",
+                500: "#f45512",
+                600: "#d9410a",
+                700: "#b4310b",
+                800: "#8f2911",
+                900: "#742511",
+              },
+            },
+            fontFamily: {
+              sans: ["system-ui", "-apple-system", "Segoe UI", "Roboto", "Noto Sans", "Helvetica Neue", "Arial", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="min-h-screen bg-cream font-sans text-stone-900 antialiased">
+    <a
+      href="#apps"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:shadow"
+      >↓</a
+    >
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 border-b border-stone-200/70 bg-cream/85 backdrop-blur">
+      <div class="mx-auto flex h-16 max-w-4xl items-center justify-between gap-4 px-4 sm:px-6">
+        <a href="#top" class="flex min-w-0 items-center gap-2.5 font-semibold text-stone-900">
+          <img src="favicon.svg" alt="" width="32" height="32" class="h-8 w-8 flex-none" />
+          <span class="truncate" data-i18n="header.name">Радослав Чакъров</span>
+        </a>
+
+        <div
+          class="flex flex-none rounded-xl bg-stone-200/70 p-1 text-sm font-semibold"
+          role="group"
+          data-i18n-aria="lang.label"
+          aria-label="Език / Language"
+        >
+          <button type="button" data-lang="bg" class="min-h-[36px] rounded-lg px-3 transition" aria-pressed="true">BG</button>
+          <button type="button" data-lang="en" class="min-h-[36px] rounded-lg px-3 transition" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="relative overflow-hidden">
+        <div
+          class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-200/50 blur-3xl sm:h-96 sm:w-96"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="pointer-events-none absolute -left-32 top-40 h-64 w-64 rounded-full bg-amber-200/40 blur-3xl"
+          aria-hidden="true"
+        ></div>
+
+        <div class="relative mx-auto max-w-4xl px-4 pb-14 pt-12 sm:px-6 sm:pb-20 sm:pt-20">
+          <p
+            class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-sm font-semibold text-brand-700 ring-1 ring-brand-200"
+          >
+            <span class="h-2 w-2 rounded-full bg-brand-500" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Kotlin + Jetpack Compose</span>
+          </p>
+          <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-stone-900 sm:text-6xl" data-i18n="hero.title">
+            Android приложения
+          </h1>
+          <p class="mt-4 text-lg font-medium text-stone-700 sm:text-xl" data-i18n="hero.subtitle">
+            Радослав Чакъров — самоук разработчик от Крумовград.
+          </p>
+          <p class="mt-3 max-w-2xl leading-relaxed text-stone-600" data-i18n="hero.lead">
+            Безплатни приложения за телефон. Сваляш APK файла директно от GitHub и го инсталираш за минута.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="#apps"
+              class="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-brand-600 px-6 font-semibold text-white shadow-sm transition hover:bg-brand-700"
+              data-i18n="hero.ctaApps"
+              >Виж приложенията</a
+            >
+            <a
+              href="#install"
+              class="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-white px-6 font-semibold text-stone-800 ring-1 ring-inset ring-stone-300 transition hover:bg-stone-50"
+              data-i18n="hero.ctaInstall"
+              >Как да инсталирам</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Apps -->
+      <section id="apps" class="scroll-mt-16">
+        <div class="mx-auto max-w-4xl px-4 pb-16 sm:px-6 sm:pb-24">
+          <h2 class="text-2xl font-bold tracking-tight sm:text-3xl" data-i18n="apps.title">Приложения</h2>
+          <p class="mt-2 max-w-2xl leading-relaxed text-stone-600" data-i18n="apps.lead"></p>
+          <ul id="app-list" class="mt-8 space-y-6" role="list"></ul>
+          <noscript>
+            <p class="mt-8 rounded-2xl bg-white p-5 ring-1 ring-stone-200">
+              За да видиш приложенията, включи JavaScript. / Enable JavaScript to see the apps.
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- Install -->
+      <section id="install" class="scroll-mt-16 border-t border-stone-200/70 bg-stone-100/60">
+        <div class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-24">
+          <h2 class="text-2xl font-bold tracking-tight sm:text-3xl" data-i18n="install.title">Как да инсталирам APK</h2>
+          <p class="mt-2 max-w-2xl leading-relaxed text-stone-600" data-i18n="install.lead"></p>
+          <ol id="install-steps" class="mt-8 grid gap-4 sm:grid-cols-2"></ol>
+          <p class="mt-6 text-sm leading-relaxed text-stone-500">
+            💡 <span data-i18n="install.tip"></span>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-stone-200/70">
+      <div
+        class="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-8 text-sm text-stone-500 sm:flex-row sm:items-center sm:justify-between sm:px-6"
+      >
+        <p>© <span id="year"></span> <span data-i18n="footer.copy">Радослав Чакъров</span></p>
+        <nav class="flex gap-6 font-semibold">
+          <a
+            href="https://waitingboy-collab.github.io/radoslav-portfolio/"
+            target="_blank"
+            rel="noopener"
+            class="text-stone-700 hover:text-brand-700"
+            data-i18n="footer.portfolio"
+            >Портфолио</a
+          >
+          <a
+            href="https://github.com/waitingboy-collab"
+            target="_blank"
+            rel="noopener"
+            class="text-stone-700 hover:text-brand-700"
+            data-i18n="footer.github"
+            >GitHub</a
+          >
+        </nav>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
